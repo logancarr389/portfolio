@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a Cornell sophomore studying mechanical engineering. I am interested in aerodynamic analysis and nuclear energy. After graduation, I plan to commision as an officer in the US Navy.
