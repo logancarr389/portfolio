@@ -51,7 +51,7 @@ For analysis, I isolated one of the two trusses. Each truss bears half of the 30
 
 I treated the loading as concentrated loads at each of the bottom joints and the self weight as concentrated loads at each of the top joints. 
 
-![Free body diagram]({{ site.baseurl }}/assets/images/FBD.jpg)   
+![Free body diagram]({{ site.baseurl }}/assets/images/FBDs2.png)   
 
 ## Complete member-force analysis:
 
@@ -63,9 +63,9 @@ I operated under these conditions:
 
 ΣFy = 0 
 
-Ay = 8.258 kN
+Ay = 8.269 kN
 
-By = 8.258 kN
+By = 8.269 kN
 
 Ax = 0 kN
 
@@ -150,16 +150,16 @@ This is less than the maximum allowable deformation of 25 mm, satisfying the des
 
 We started with a baseline sizing that turned out to be oversized. Here is a table documenting the comparison of different cross sections:
 
-| Design | Cross Section | Mass, Both Trusses | Min. FS | Deflection | Result |
+| Design | Cross Section | Mass, Both Trusses | Min. FS | Center Deflection | Result |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 60 × 60 × 3 mm | 475.98 kg | 7.80 | 1.40 mm | Pass |
-| 2 | 50 × 50 × 3 mm | 392.48 kg | 4.49 | 1.66 mm | Pass |
-| **3** | **40 × 40 × 3 mm** | **308.97 kg** | **2.25** | **2.05 mm** | **Pass** |
-| 4 | 40 × 40 × 2 mm | 211.55 kg | 1.67 | 2.91 mm | Fail |
+| 1 | 60 × 60 × 3 mm | 483.25 kg | 8.09 | 1.34 mm | Pass |
+| 2 | 50 × 50 × 3 mm | 398.47 kg | 4.65 | 1.59 mm | Pass |
+| **3** | **40 × 40 × 3 mm** | **313.69 kg** | **2.34** | **1.97 mm** | **Pass** |
+| 4 | 40 × 40 × 2 mm | 214.78 kg | 1.73 | 2.78 mm | Fail |
 
 Option 3 had the lowest mass while still passing structural objectives. 
 
-![Comparison of design iterations]({{ site.baseurl }}/assets/images/MassReduction.jpg)   
+![Comparison of design iterations]({{ site.baseurl }}/assets/images/MRC.jpg)   
 
 ## Final design drawing and engineering recommendations:
 Final Design Specifications:
