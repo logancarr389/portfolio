@@ -27,6 +27,12 @@ The bridge needed to meet the following requirements while also minimizing the a
 
 ## Executive summary: 
 
+The goal of this project was to design a pedestrian bridge that was lightweight while maintaining the ability to span a gorge in Ithaca, New York while bearing load. After analysis, a Warren truss was selected for the bridge because of its simplicity, symmetry, and efficient use of members. The final design I settled on consists of two identical Warren trusses. Each truss contains 15 members that are each 3 meters in length. Each member is constructed from steel with hollow square cross sections.
+
+I analyzed this configuration with a variety of methods. These included support reaction calculations, method-of-joints analysis, axial stress and buckling calculations, and the unit-load method for vertical deflection. I also evaluated a variety of cross section geometries, seeing if it was possible to reduce mass while still satisfying the structural requirements. This led to me reducing the initial 60 × 60 × 3 mm geometry to 40 × 40 × 3 mm.
+
+The factor of safety of the final design was found to be 2.34. The center vertical deflection was approximately 1.97 mm. The total longitudinal truss mass was  313.69 kg. As compared with the initial design, this shows a 35.1% decrease in structural mass while still satisfying the structural requirements under the assumptions of the idealized planar truss model. 
+
 ## Initial Sketch and Proposed truss geometry: 
 I selected a Warren truss because of its simplicity, symmetry, and efficiency. The Warren truss consists of a series of triangular configurations, providing sufficient structural stability while using relatively few members. This makes it good for reducing weight. 
 
@@ -164,20 +170,24 @@ Final Design Specifications:
 | Number of longitudinal trusses | 2 |
 | Span | 12 m |
 | Width | 2 m |
-| Height | 2.5 m |
+| Height | 2.6 m |
 | Panels | 4 bottom-chord panels |
 | Members per truss | 15 |
+| Member Length (all) | 3 m |
 | Material | Steel, assumed 250 MPa yield |
 | Cross section | 40 × 40 × 3 mm SHS |
-| Total longitudinal-truss mass | 308.97 kg |
-| Minimum calculated FS | 2.25 |
-| Center vertical deflection | 2.05 mm |
+| Total longitudinal-truss mass | 313.69 kg |
+| Minimum calculated FS | 2.34 |
+| Center vertical deflection | 1.97 mm |
 
 Final Design Drawing:
-[goodnotes screenshot]
+![Final Design Drawing]({{ site.baseurl }}/assets/images/FDD.jpg) 
 
-Engineering Reccomendation:
-[insert here]
+This final Warren truss design was selected because it fulfilled all of the engineering requirements while allowing for a significant reduction in mass. The governing failure mode was identified as buckling of the top center member, and this is what limited further reduction of the member cross sectional area. Because of this, future designs could optimize further by using different cross sections for different members, depending on how much load each one is bearing. This could further reduce the structural mass while still satisfying structural requirements. 
+
+Before construction, further analysis would be required that includes the elements left out by the simplified planar truss model. These elements include the pedestrian deck, transverse supports, lateral bracing, and connections.
+
+As a whole, my proposed design provides an efficient and simple initial solution to the provided task that satisfies the structural requirements under an idealized model. However, it allows for further optimization and refinement. 
 
 ## AI Disclosure:
-For this project I used artifical intelligence to answer questions about how to navigate the github codespace and how to format the website properly. For example, these questions included how to turn my data into the presentable tables above, how to insert an image into the codespace, and how to apply subscripts. 
+For this project I used artifical intelligence to answer questions about how to navigate the github codespace and how to format the website properly. For example, these questions included how to turn my data into the presentable tables above, how to insert an image into the codespace, and how to apply subscripts.
