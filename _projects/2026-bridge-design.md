@@ -159,7 +159,7 @@ We started with a baseline sizing that turned out to be oversized. Here is a tab
 
 Option 3 had the lowest mass while still passing structural objectives. 
 
-![Comparison of design iterations]({{ site.baseurl }}/assets/images/MRC.jpg)   
+![Comparison of design iterations]({{ site.baseurl }}/assets/images/MRC.png)   
 
 ## Final design drawing and engineering recommendations:
 Final Design Specifications:
