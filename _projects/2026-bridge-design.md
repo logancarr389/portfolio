@@ -49,7 +49,7 @@ This was chosen as a practical starting point in order to analyze the truss and 
 ## Free-body diagrams:
 For analysis, I isolated one of the two trusses. Each truss bears half of the 30kN load, so 15 kN each. This is distributed evenly across the 12 meter span, with 1.25 kN/m. 
 
-I treated the loading as concentrated loads at each of the bottom joints and the self weight as concentrated loads at each of the top joints. 
+I treated the loading as concentrated loads at each of the bottom joints and the self weight is distributed between both member's endpoint joints. 
 
 ![Free body diagram]({{ site.baseurl }}/assets/images/FBDs2.png)   
 
@@ -73,7 +73,7 @@ Ax = 0 kN
 
 This solves for all of the members of the truss. The largest compression force occurs at the top central member (9.578 kN), while the largest tensile force occurs in the two bottom central members (8.436 kN).
 
-All upper members experience compression while all lower members experience tension. The diagonal members alternate between tension and compression. 
+All top-chord members experience compression, while all bottom-chord members experience tension. The diagonal members alternate between tension and compression. 
 
 | Member | Force (kN) | Classification |
 | --- | ---: | --- |
@@ -110,7 +110,7 @@ Final truss design:
 
 ## Vertical deflection calculation:
 
-I used the unit-load method in order to find the maximum vertical deflection at the center of the truss. For this method, I used a hypothetical unit load directed downward at the middle of the truss rather than the actual distributed loading. 
+I used the unit-load method in order to find the vertical deflection at the center joint B2. For this method, I used a hypothetical unit load directed downward at the middle of the truss rather than the actual distributed loading. 
 
 Here is the calculation for one of the members:
 
@@ -159,7 +159,7 @@ We started with a baseline sizing that turned out to be oversized. Here is a tab
 
 Option 3 had the lowest mass while still passing structural objectives. 
 
-![Comparison of design iterations]({{ site.baseurl }}/assets/images/MRC.png)   
+![Comparison of design iterations]({{ site.baseurl }}/assets/images/MRC.jpg)   
 
 ## Final design drawing and engineering recommendations:
 Final Design Specifications:
